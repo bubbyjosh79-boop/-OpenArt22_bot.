@@ -1,0 +1,10 @@
+{
+  "name": "telegram-ai-miniapp",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo 'Building site...'"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}
